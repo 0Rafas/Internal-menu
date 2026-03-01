@@ -1,0 +1,8 @@
+﻿  dllmain.cpp
+  hooks.cpp
+  Generating code
+  1224 of 1792 functions (68.3%) were compiled, the rest were copied from previous compilation.
+    127 functions were new in current compilation
+    109 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  internal menu.vcxproj -> C:\Users\P1\OneDrive\Desktop\Orders\projects\internal menu\build\internal menu.dll
